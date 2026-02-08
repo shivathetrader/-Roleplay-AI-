@@ -1,0 +1,37 @@
+roleplay-ai-app/
+├── frontend/                    # Next.js Frontend
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── page.tsx        # Landing page
+│   │   │   ├── layout.tsx      # Root layout
+│   │   │   ├── login/
+│   │   │   ├── signup/
+│   │   │   ├── dashboard/
+│   │   │   ├── create-character/
+│   │   │   ├── chat/
+│   │   │   ├── buy-credits/
+│   │   │   ├── terms/
+│   │   │   ├── privacy/
+│   │   │   └── refund/
+│   │   ├── components/
+│   │   ├── lib/
+│   │   └── styles/
+│   ├── public/
+│   ├── package.json
+│   ├── next.config.js
+│   └── tailwind.config.js
+│
+├── backend/                     # Node.js/Express Backend
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── middleware/
+│   │   ├── services/
+│   │   └── server.js
+│   ├── package.json
+│   └── .env.example
+│
+├── README.md
+└── DEPLOYMENT.md
